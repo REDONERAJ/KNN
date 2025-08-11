@@ -62,5 +62,10 @@ Install dependencies with:
 
 ```bash
 pip install -r requirements.txt
+```
 ---
 📷 Screenshot
+<img width="1366" height="644" alt="Screenshot 2025-08-11 105438" src="https://github.com/user-attachments/assets/c5a32175-3bf9-4728-ac14-ffd1316a423e" />
+<img width="1366" height="644" alt="Screenshot 2025-08-11 105514" src="https://github.com/user-attachments/assets/cab4fcc2-3bd3-4761-8a88-1f120aab5303" />
+<img width="1366" height="647" alt="Screenshot 2025-08-11 105525" src="https://github.com/user-attachments/assets/2a7a6577-009a-41f7-a017-38d01ca879dd" />
+
